@@ -1,0 +1,386 @@
+[
+  {
+    "category": "Funny",
+    "options": [
+      "Have your running shoes announce every shortcut you take",
+      "Have your umbrella announce every puddle you avoid"
+    ],
+    "id": "would-you-rather-001"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Get a tiny trophy every time you finish the dishes",
+      "Get a ten-second parade every time you take out the trash"
+    ],
+    "id": "would-you-rather-002"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Have to introduce yourself with a fake royal title",
+      "Have to say goodbye like the host of a game show"
+    ],
+    "id": "would-you-rather-003"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Wear socks that squeak only in quiet rooms",
+      "Wear a coat that crackles only when someone whispers"
+    ],
+    "id": "would-you-rather-004"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Eat soup from a measuring jug",
+      "Eat cereal from a flower vase"
+    ],
+    "id": "would-you-rather-005"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Have a tiny announcer narrate every grocery decision",
+      "Have a drummer play a solo every time you change your mind"
+    ],
+    "id": "would-you-rather-006"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Own a vacuum that demands a pep talk",
+      "Own a dishwasher that insists on a round of applause"
+    ],
+    "id": "would-you-rather-007"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Have all your photos photobombed by the same pigeon",
+      "Have every video call open with a close-up of a goldfish"
+    ],
+    "id": "would-you-rather-008"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Host a birthday party where everyone dresses as your favorite snack",
+      "Host one where everyone imitates your favorite catchphrase"
+    ],
+    "id": "would-you-rather-009"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Have a backpack that makes a bicycle bell sound when opened",
+      "Have pockets that jingle every time you sit down"
+    ],
+    "id": "would-you-rather-010"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Be followed around a museum by someone dressed as a painting",
+      "Be followed around a grocery store by someone dressed as a receipt"
+    ],
+    "id": "would-you-rather-011"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Have to name all your snacks like racehorses",
+      "Have to rate every glass of water like a food critic"
+    ],
+    "id": "would-you-rather-012"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Grow a mustache that curls when you laugh",
+      "Grow eyebrows that wiggle when you’re curious"
+    ],
+    "id": "would-you-rather-013"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Have to wear a cape to every appointment",
+      "Have to bring a tiny briefcase to every party"
+    ],
+    "id": "would-you-rather-014"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Have a mirror that gives you dramatic stage directions",
+      "Have a refrigerator that asks you riddles before dessert"
+    ],
+    "id": "would-you-rather-015"
+  },
+  {
+    "category": "Funny",
+    "options": [
+      "Go through a week with a ringtone made from your own laugh",
+      "Go through a week with an alarm made from your own snore"
+    ],
+    "id": "would-you-rather-016"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Get an extra hour before breakfast every day",
+      "Get an extra hour after dinner every day"
+    ],
+    "id": "would-you-rather-017"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Have every grocery trip take five minutes",
+      "Have every meal leave zero dishes"
+    ],
+    "id": "would-you-rather-018"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Borrow any tool from your neighbors",
+      "Borrow any board game from your neighbors"
+    ],
+    "id": "would-you-rather-019"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Never wait for an elevator",
+      "Never wait for a table at a restaurant"
+    ],
+    "id": "would-you-rather-020"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Have a surprise day off each month",
+      "Leave work an hour early every Friday"
+    ],
+    "id": "would-you-rather-021"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Get better at remembering people’s names",
+      "Get better at remembering things they told you"
+    ],
+    "id": "would-you-rather-022"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Always find a parking spot right away",
+      "Always catch your bus or train with a minute to spare"
+    ],
+    "id": "would-you-rather-023"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Live above a bookstore that closes early",
+      "Live above a café that opens before sunrise"
+    ],
+    "id": "would-you-rather-024"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Have someone plan your meals for the week",
+      "Have someone pack your bag every time you travel"
+    ],
+    "id": "would-you-rather-025"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Get a small room just for hobbies",
+      "Get a balcony just large enough for a table and two chairs"
+    ],
+    "id": "would-you-rather-026"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Keep only one excellent kitchen knife",
+      "Keep a whole drawer of useful kitchen gadgets"
+    ],
+    "id": "would-you-rather-027"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Eat your favorite meal once a week",
+      "Try a new dish every week with no repeats"
+    ],
+    "id": "would-you-rather-028"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Get free movie tickets for a year",
+      "Get free tickets to neighborhood events for a year"
+    ],
+    "id": "would-you-rather-029"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Send all your messages as short voice notes",
+      "Send all your messages as handwritten postcards"
+    ],
+    "id": "would-you-rather-030"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Have a closet that’s always tidy",
+      "Have a calendar that’s never overbooked"
+    ],
+    "id": "would-you-rather-031"
+  },
+  {
+    "category": "Everyday",
+    "options": [
+      "Take a short walk with a friend every morning",
+      "Share a slow dinner with a friend once a week"
+    ],
+    "id": "would-you-rather-032"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Kayak through a flooded forest at sunrise",
+      "Hike across a salt flat at dusk"
+    ],
+    "id": "would-you-rather-033"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Spend a night in a desert camp with an astronomer",
+      "Spend a night on a sailboat with a marine biologist"
+    ],
+    "id": "would-you-rather-034"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Take a bicycle trip between small islands by ferry",
+      "Take a walking trip between mountain villages"
+    ],
+    "id": "would-you-rather-035"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Explore a maze of sandstone arches",
+      "Explore a city of narrow alleys built over canals"
+    ],
+    "id": "would-you-rather-036"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Cook with a shepherd in a mountain hut",
+      "Cook with a fisherman at a harbor market"
+    ],
+    "id": "would-you-rather-037"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "See a field of icebergs from a coastal trail",
+      "See a lava field from a hilltop at sunset"
+    ],
+    "id": "would-you-rather-038"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Follow a trail marked by painted stones",
+      "Paddle a route marked by tiny floating lanterns"
+    ],
+    "id": "would-you-rather-039"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Stay in a yurt on a windy plain",
+      "Stay in a stilt house at the edge of a lagoon"
+    ],
+    "id": "would-you-rather-040"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Spend a day at a festival you found by accident",
+      "Spend a day on an island that most visitors pass by"
+    ],
+    "id": "would-you-rather-041"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Watch wild horses from a distance",
+      "Listen to whales from a hydrophone on a boat"
+    ],
+    "id": "would-you-rather-042"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Tour a city before anything opens",
+      "Tour a city after the last train leaves"
+    ],
+    "id": "would-you-rather-043"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Get one long photo walk in the rain",
+      "Get one short photo walk in perfect golden light"
+    ],
+    "id": "would-you-rather-044"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Discover an abandoned orchard on a hike",
+      "Discover a working watermill on a bike ride"
+    ],
+    "id": "would-you-rather-045"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Take a climbing lesson on real rock",
+      "Take a sailing lesson in a tidal bay"
+    ],
+    "id": "would-you-rather-046"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "Pack one outfit and leave for a whole week",
+      "Pick your destination using a train departures board"
+    ],
+    "id": "would-you-rather-047"
+  },
+  {
+    "category": "Adventure",
+    "options": [
+      "See a night market being set up before dark",
+      "See a flower market before its first morning sale"
+    ],
+    "id": "would-you-rather-048"
+  }
+]

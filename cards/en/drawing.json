@@ -1,0 +1,362 @@
+[
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Fish",
+    "id": "drawing-001"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Duck",
+    "id": "drawing-002"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Snail",
+    "id": "drawing-003"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Butterfly",
+    "id": "drawing-004"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Turtle",
+    "id": "drawing-005"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Giraffe",
+    "id": "drawing-006"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Jellyfish",
+    "id": "drawing-007"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Sea turtle",
+    "id": "drawing-008"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Ladybug",
+    "id": "drawing-009"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Peacock",
+    "id": "drawing-010"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Scorpion",
+    "id": "drawing-011"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Red panda",
+    "id": "drawing-012"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Easy",
+    "text": "Carrot",
+    "id": "drawing-013"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Easy",
+    "text": "Hamburger",
+    "id": "drawing-014"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Easy",
+    "text": "Egg",
+    "id": "drawing-015"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Easy",
+    "text": "Bunch of grapes",
+    "id": "drawing-016"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Easy",
+    "text": "Watermelon slice",
+    "id": "drawing-017"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Easy",
+    "text": "Bread loaf",
+    "id": "drawing-018"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Medium",
+    "text": "Waffle with syrup",
+    "id": "drawing-019"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Medium",
+    "text": "Taco with extra cheese",
+    "id": "drawing-020"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Medium",
+    "text": "Bowl of ramen",
+    "id": "drawing-021"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Medium",
+    "text": "Avocado toast",
+    "id": "drawing-022"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Medium",
+    "text": "Strawberry milkshake",
+    "id": "drawing-023"
+  },
+  {
+    "category": "Food",
+    "difficulty": "Medium",
+    "text": "A stack of pancakes",
+    "id": "drawing-024"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Key",
+    "id": "drawing-025"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Pencil",
+    "id": "drawing-026"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Candle",
+    "id": "drawing-027"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Sunglasses",
+    "id": "drawing-028"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Kite",
+    "id": "drawing-029"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Bell",
+    "id": "drawing-030"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "Wheelbarrow",
+    "id": "drawing-031"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "Gardening gloves",
+    "id": "drawing-032"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "Snow globe",
+    "id": "drawing-033"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "Alarm clock with bells",
+    "id": "drawing-034"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "A stapler",
+    "id": "drawing-035"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "A pair of roller skates",
+    "id": "drawing-036"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Easy",
+    "text": "Beach",
+    "id": "drawing-037"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Easy",
+    "text": "Farm",
+    "id": "drawing-038"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Easy",
+    "text": "Zoo",
+    "id": "drawing-039"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Easy",
+    "text": "Forest",
+    "id": "drawing-040"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Easy",
+    "text": "Park",
+    "id": "drawing-041"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Easy",
+    "text": "School",
+    "id": "drawing-042"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Medium",
+    "text": "Tree house",
+    "id": "drawing-043"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Medium",
+    "text": "Aquarium tunnel",
+    "id": "drawing-044"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Medium",
+    "text": "Airport arrivals hall",
+    "id": "drawing-045"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Medium",
+    "text": "Bicycle shop",
+    "id": "drawing-046"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Medium",
+    "text": "Amusement park",
+    "id": "drawing-047"
+  },
+  {
+    "category": "Places",
+    "difficulty": "Medium",
+    "text": "Farmers' market",
+    "id": "drawing-048"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Jump rope",
+    "id": "drawing-049"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Ride a bike",
+    "id": "drawing-050"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Water a plant",
+    "id": "drawing-051"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Walk a dog",
+    "id": "drawing-052"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Clap your hands",
+    "id": "drawing-053"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Fly a kite",
+    "id": "drawing-054"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Tie a shoelace",
+    "id": "drawing-055"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Skate on one foot",
+    "id": "drawing-056"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Hang a picture",
+    "id": "drawing-057"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Wash the dishes",
+    "id": "drawing-058"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Paint a fence",
+    "id": "drawing-059"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Flip a tortilla",
+    "id": "drawing-060"
+  }
+]

@@ -1,0 +1,60 @@
+charades-001 | Animals | Penguin
+charades-002 | Animals | Kangaroo
+charades-003 | Animals | Frog
+charades-004 | Animals | Rabbit
+charades-005 | Animals | Dinosaur
+charades-006 | Animals | Flamingo
+charades-007 | Animals | Woodpecker
+charades-008 | Animals | Sloth
+charades-009 | Animals | Octopus
+charades-010 | Animals | Meerkat
+charades-011 | Actions | Brushing your teeth
+charades-012 | Actions | Clapping
+charades-013 | Actions | Dancing
+charades-014 | Actions | Sleeping
+charades-015 | Actions | Swimming
+charades-016 | Actions | Blowing up a balloon
+charades-017 | Actions | Losing your balance
+charades-018 | Actions | Hailing a taxi
+charades-019 | Actions | Lifting weights
+charades-020 | Actions | Making a paper airplane
+charades-021 | Food & Drink | Pizza
+charades-022 | Food & Drink | Popcorn
+charades-023 | Food & Drink | Ice cream
+charades-024 | Food & Drink | A cup of tea
+charades-025 | Food & Drink | French fries
+charades-026 | Food & Drink | Rolling sushi
+charades-027 | Food & Drink | Flipping a pancake
+charades-028 | Food & Drink | Toasting a marshmallow
+charades-029 | Food & Drink | Squeezing a lemon
+charades-030 | Food & Drink | Cracking an egg
+charades-031 | Sports | Basketball
+charades-032 | Sports | Tennis
+charades-033 | Sports | Soccer
+charades-034 | Sports | Baseball
+charades-035 | Sports | Bowling
+charades-036 | Sports | Rock climbing
+charades-037 | Sports | Fencing
+charades-038 | Sports | Table tennis
+charades-039 | Sports | Hurdles
+charades-040 | Sports | Curling
+charades-041 | Jobs | Chef
+charades-042 | Jobs | Firefighter
+charades-043 | Jobs | Teacher
+charades-044 | Jobs | Doctor
+charades-045 | Jobs | Pilot
+charades-046 | Jobs | Magician
+charades-047 | Jobs | Electrician
+charades-048 | Jobs | Mail carrier
+charades-049 | Jobs | Astronaut
+charades-050 | Jobs | Zookeeper
+charades-051 | Objects | Umbrella
+charades-052 | Objects | Phone
+charades-053 | Objects | Toothbrush
+charades-054 | Objects | Guitar
+charades-055 | Objects | Scissors
+charades-056 | Objects | Binoculars
+charades-057 | Objects | Vacuum cleaner
+charades-058 | Objects | Stapler
+charades-059 | Objects | A yo-yo
+charades-060 | Objects | Lawn mower

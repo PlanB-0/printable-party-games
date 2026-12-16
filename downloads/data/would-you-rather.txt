@@ -1,0 +1,48 @@
+would-you-rather-001 | Funny | Have your running shoes announce every shortcut you take OR Have your umbrella announce every puddle you avoid
+would-you-rather-002 | Funny | Get a tiny trophy every time you finish the dishes OR Get a ten-second parade every time you take out the trash
+would-you-rather-003 | Funny | Have to introduce yourself with a fake royal title OR Have to say goodbye like the host of a game show
+would-you-rather-004 | Funny | Wear socks that squeak only in quiet rooms OR Wear a coat that crackles only when someone whispers
+would-you-rather-005 | Funny | Eat soup from a measuring jug OR Eat cereal from a flower vase
+would-you-rather-006 | Funny | Have a tiny announcer narrate every grocery decision OR Have a drummer play a solo every time you change your mind
+would-you-rather-007 | Funny | Own a vacuum that demands a pep talk OR Own a dishwasher that insists on a round of applause
+would-you-rather-008 | Funny | Have all your photos photobombed by the same pigeon OR Have every video call open with a close-up of a goldfish
+would-you-rather-009 | Funny | Host a birthday party where everyone dresses as your favorite snack OR Host one where everyone imitates your favorite catchphrase
+would-you-rather-010 | Funny | Have a backpack that makes a bicycle bell sound when opened OR Have pockets that jingle every time you sit down
+would-you-rather-011 | Funny | Be followed around a museum by someone dressed as a painting OR Be followed around a grocery store by someone dressed as a receipt
+would-you-rather-012 | Funny | Have to name all your snacks like racehorses OR Have to rate every glass of water like a food critic
+would-you-rather-013 | Funny | Grow a mustache that curls when you laugh OR Grow eyebrows that wiggle when you’re curious
+would-you-rather-014 | Funny | Have to wear a cape to every appointment OR Have to bring a tiny briefcase to every party
+would-you-rather-015 | Funny | Have a mirror that gives you dramatic stage directions OR Have a refrigerator that asks you riddles before dessert
+would-you-rather-016 | Funny | Go through a week with a ringtone made from your own laugh OR Go through a week with an alarm made from your own snore
+would-you-rather-017 | Everyday | Get an extra hour before breakfast every day OR Get an extra hour after dinner every day
+would-you-rather-018 | Everyday | Have every grocery trip take five minutes OR Have every meal leave zero dishes
+would-you-rather-019 | Everyday | Borrow any tool from your neighbors OR Borrow any board game from your neighbors
+would-you-rather-020 | Everyday | Never wait for an elevator OR Never wait for a table at a restaurant
+would-you-rather-021 | Everyday | Have a surprise day off each month OR Leave work an hour early every Friday
+would-you-rather-022 | Everyday | Get better at remembering people’s names OR Get better at remembering things they told you
+would-you-rather-023 | Everyday | Always find a parking spot right away OR Always catch your bus or train with a minute to spare
+would-you-rather-024 | Everyday | Live above a bookstore that closes early OR Live above a café that opens before sunrise
+would-you-rather-025 | Everyday | Have someone plan your meals for the week OR Have someone pack your bag every time you travel
+would-you-rather-026 | Everyday | Get a small room just for hobbies OR Get a balcony just large enough for a table and two chairs
+would-you-rather-027 | Everyday | Keep only one excellent kitchen knife OR Keep a whole drawer of useful kitchen gadgets
+would-you-rather-028 | Everyday | Eat your favorite meal once a week OR Try a new dish every week with no repeats
+would-you-rather-029 | Everyday | Get free movie tickets for a year OR Get free tickets to neighborhood events for a year
+would-you-rather-030 | Everyday | Send all your messages as short voice notes OR Send all your messages as handwritten postcards
+would-you-rather-031 | Everyday | Have a closet that’s always tidy OR Have a calendar that’s never overbooked
+would-you-rather-032 | Everyday | Take a short walk with a friend every morning OR Share a slow dinner with a friend once a week
+would-you-rather-033 | Adventure | Kayak through a flooded forest at sunrise OR Hike across a salt flat at dusk
+would-you-rather-034 | Adventure | Spend a night in a desert camp with an astronomer OR Spend a night on a sailboat with a marine biologist
+would-you-rather-035 | Adventure | Take a bicycle trip between small islands by ferry OR Take a walking trip between mountain villages
+would-you-rather-036 | Adventure | Explore a maze of sandstone arches OR Explore a city of narrow alleys built over canals
+would-you-rather-037 | Adventure | Cook with a shepherd in a mountain hut OR Cook with a fisherman at a harbor market
+would-you-rather-038 | Adventure | See a field of icebergs from a coastal trail OR See a lava field from a hilltop at sunset
+would-you-rather-039 | Adventure | Follow a trail marked by painted stones OR Paddle a route marked by tiny floating lanterns
+would-you-rather-040 | Adventure | Stay in a yurt on a windy plain OR Stay in a stilt house at the edge of a lagoon
+would-you-rather-041 | Adventure | Spend a day at a festival you found by accident OR Spend a day on an island that most visitors pass by
+would-you-rather-042 | Adventure | Watch wild horses from a distance OR Listen to whales from a hydrophone on a boat
+would-you-rather-043 | Adventure | Tour a city before anything opens OR Tour a city after the last train leaves
+would-you-rather-044 | Adventure | Get one long photo walk in the rain OR Get one short photo walk in perfect golden light
+would-you-rather-045 | Adventure | Discover an abandoned orchard on a hike OR Discover a working watermill on a bike ride
+would-you-rather-046 | Adventure | Take a climbing lesson on real rock OR Take a sailing lesson in a tidal bay
+would-you-rather-047 | Adventure | Pack one outfit and leave for a whole week OR Pick your destination using a train departures board
+would-you-rather-048 | Adventure | See a night market being set up before dark OR See a flower market before its first morning sale

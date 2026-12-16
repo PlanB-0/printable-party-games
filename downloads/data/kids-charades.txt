@@ -1,0 +1,60 @@
+kids-charades-001 | Animals | Dog
+kids-charades-002 | Animals | Cat
+kids-charades-003 | Animals | Bunny
+kids-charades-004 | Animals | Monkey
+kids-charades-005 | Animals | Elephant
+kids-charades-006 | Animals | A penguin waddles
+kids-charades-007 | Animals | A bear looks for honey
+kids-charades-008 | Animals | A cat licks its paws
+kids-charades-009 | Animals | A dog digs a hole
+kids-charades-010 | Animals | A snake slides by
+kids-charades-011 | Everyday Moves | Jump
+kids-charades-012 | Everyday Moves | Clap
+kids-charades-013 | Everyday Moves | Wave
+kids-charades-014 | Everyday Moves | Dance
+kids-charades-015 | Everyday Moves | Sleep
+kids-charades-016 | Everyday Moves | Brush your teeth
+kids-charades-017 | Everyday Moves | Tie your shoes
+kids-charades-018 | Everyday Moves | Put on a coat
+kids-charades-019 | Everyday Moves | Wash your hands
+kids-charades-020 | Everyday Moves | Brush your hair
+kids-charades-021 | Food & Snacks | Ice cream cone
+kids-charades-022 | Food & Snacks | Banana
+kids-charades-023 | Food & Snacks | Apple
+kids-charades-024 | Food & Snacks | Pizza slice
+kids-charades-025 | Food & Snacks | Spaghetti
+kids-charades-026 | Food & Snacks | Peel an orange
+kids-charades-027 | Food & Snacks | Flip a pancake
+kids-charades-028 | Food & Snacks | Sip hot cocoa
+kids-charades-029 | Food & Snacks | Make a sandwich
+kids-charades-030 | Food & Snacks | Crack an egg
+kids-charades-031 | Toys & Games | Teddy bear
+kids-charades-032 | Toys & Games | Toy car
+kids-charades-033 | Toys & Games | Puppet
+kids-charades-034 | Toys & Games | Hula hoop
+kids-charades-035 | Toys & Games | Blocks
+kids-charades-036 | Toys & Games | Stack a tower of blocks
+kids-charades-037 | Toys & Games | Rock a baby doll
+kids-charades-038 | Toys & Games | Roll the dice
+kids-charades-039 | Toys & Games | Push a toy stroller
+kids-charades-040 | Toys & Games | Fly a toy plane
+kids-charades-041 | School | Write
+kids-charades-042 | School | Read
+kids-charades-043 | School | Draw
+kids-charades-044 | School | Count
+kids-charades-045 | School | Paint
+kids-charades-046 | School | Sharpen a pencil
+kids-charades-047 | School | Read a story to the class
+kids-charades-048 | School | Paint a rainbow
+kids-charades-049 | School | Carry a stack of books
+kids-charades-050 | School | Draw a big circle
+kids-charades-051 | Around the House | Sweep the floor
+kids-charades-052 | Around the House | Fold a towel
+kids-charades-053 | Around the House | Open a door
+kids-charades-054 | Around the House | Make the bed
+kids-charades-055 | Around the House | Turn on a light
+kids-charades-056 | Around the House | Put clothes in a basket
+kids-charades-057 | Around the House | Wipe a spill off the table
+kids-charades-058 | Around the House | Pour water into a glass
+kids-charades-059 | Around the House | Wash a bowl
+kids-charades-060 | Around the House | Hang up a coat

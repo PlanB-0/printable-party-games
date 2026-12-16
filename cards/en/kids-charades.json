@@ -1,0 +1,362 @@
+[
+  {
+    "category": "Animals",
+    "difficulty": "Very Easy",
+    "text": "Dog",
+    "id": "kids-charades-001"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Very Easy",
+    "text": "Cat",
+    "id": "kids-charades-002"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Very Easy",
+    "text": "Bunny",
+    "id": "kids-charades-003"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Very Easy",
+    "text": "Monkey",
+    "id": "kids-charades-004"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Very Easy",
+    "text": "Elephant",
+    "id": "kids-charades-005"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "A penguin waddles",
+    "id": "kids-charades-006"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "A bear looks for honey",
+    "id": "kids-charades-007"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "A cat licks its paws",
+    "id": "kids-charades-008"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "A dog digs a hole",
+    "id": "kids-charades-009"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "A snake slides by",
+    "id": "kids-charades-010"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Very Easy",
+    "text": "Jump",
+    "id": "kids-charades-011"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Very Easy",
+    "text": "Clap",
+    "id": "kids-charades-012"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Very Easy",
+    "text": "Wave",
+    "id": "kids-charades-013"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Very Easy",
+    "text": "Dance",
+    "id": "kids-charades-014"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Very Easy",
+    "text": "Sleep",
+    "id": "kids-charades-015"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Easy",
+    "text": "Brush your teeth",
+    "id": "kids-charades-016"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Easy",
+    "text": "Tie your shoes",
+    "id": "kids-charades-017"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Easy",
+    "text": "Put on a coat",
+    "id": "kids-charades-018"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Easy",
+    "text": "Wash your hands",
+    "id": "kids-charades-019"
+  },
+  {
+    "category": "Everyday Moves",
+    "difficulty": "Easy",
+    "text": "Brush your hair",
+    "id": "kids-charades-020"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Very Easy",
+    "text": "Ice cream cone",
+    "id": "kids-charades-021"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Very Easy",
+    "text": "Banana",
+    "id": "kids-charades-022"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Very Easy",
+    "text": "Apple",
+    "id": "kids-charades-023"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Very Easy",
+    "text": "Pizza slice",
+    "id": "kids-charades-024"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Very Easy",
+    "text": "Spaghetti",
+    "id": "kids-charades-025"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Easy",
+    "text": "Peel an orange",
+    "id": "kids-charades-026"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Easy",
+    "text": "Flip a pancake",
+    "id": "kids-charades-027"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Easy",
+    "text": "Sip hot cocoa",
+    "id": "kids-charades-028"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Easy",
+    "text": "Make a sandwich",
+    "id": "kids-charades-029"
+  },
+  {
+    "category": "Food & Snacks",
+    "difficulty": "Easy",
+    "text": "Crack an egg",
+    "id": "kids-charades-030"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Very Easy",
+    "text": "Teddy bear",
+    "id": "kids-charades-031"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Very Easy",
+    "text": "Toy car",
+    "id": "kids-charades-032"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Very Easy",
+    "text": "Puppet",
+    "id": "kids-charades-033"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Very Easy",
+    "text": "Hula hoop",
+    "id": "kids-charades-034"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Very Easy",
+    "text": "Blocks",
+    "id": "kids-charades-035"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Easy",
+    "text": "Stack a tower of blocks",
+    "id": "kids-charades-036"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Easy",
+    "text": "Rock a baby doll",
+    "id": "kids-charades-037"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Easy",
+    "text": "Roll the dice",
+    "id": "kids-charades-038"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Easy",
+    "text": "Push a toy stroller",
+    "id": "kids-charades-039"
+  },
+  {
+    "category": "Toys & Games",
+    "difficulty": "Easy",
+    "text": "Fly a toy plane",
+    "id": "kids-charades-040"
+  },
+  {
+    "category": "School",
+    "difficulty": "Very Easy",
+    "text": "Write",
+    "id": "kids-charades-041"
+  },
+  {
+    "category": "School",
+    "difficulty": "Very Easy",
+    "text": "Read",
+    "id": "kids-charades-042"
+  },
+  {
+    "category": "School",
+    "difficulty": "Very Easy",
+    "text": "Draw",
+    "id": "kids-charades-043"
+  },
+  {
+    "category": "School",
+    "difficulty": "Very Easy",
+    "text": "Count",
+    "id": "kids-charades-044"
+  },
+  {
+    "category": "School",
+    "difficulty": "Very Easy",
+    "text": "Paint",
+    "id": "kids-charades-045"
+  },
+  {
+    "category": "School",
+    "difficulty": "Easy",
+    "text": "Sharpen a pencil",
+    "id": "kids-charades-046"
+  },
+  {
+    "category": "School",
+    "difficulty": "Easy",
+    "text": "Read a story to the class",
+    "id": "kids-charades-047"
+  },
+  {
+    "category": "School",
+    "difficulty": "Easy",
+    "text": "Paint a rainbow",
+    "id": "kids-charades-048"
+  },
+  {
+    "category": "School",
+    "difficulty": "Easy",
+    "text": "Carry a stack of books",
+    "id": "kids-charades-049"
+  },
+  {
+    "category": "School",
+    "difficulty": "Easy",
+    "text": "Draw a big circle",
+    "id": "kids-charades-050"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Very Easy",
+    "text": "Sweep the floor",
+    "id": "kids-charades-051"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Very Easy",
+    "text": "Fold a towel",
+    "id": "kids-charades-052"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Very Easy",
+    "text": "Open a door",
+    "id": "kids-charades-053"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Very Easy",
+    "text": "Make the bed",
+    "id": "kids-charades-054"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Very Easy",
+    "text": "Turn on a light",
+    "id": "kids-charades-055"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Easy",
+    "text": "Put clothes in a basket",
+    "id": "kids-charades-056"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Easy",
+    "text": "Wipe a spill off the table",
+    "id": "kids-charades-057"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Easy",
+    "text": "Pour water into a glass",
+    "id": "kids-charades-058"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Easy",
+    "text": "Wash a bowl",
+    "id": "kids-charades-059"
+  },
+  {
+    "category": "Around the House",
+    "difficulty": "Easy",
+    "text": "Hang up a coat",
+    "id": "kids-charades-060"
+  }
+]

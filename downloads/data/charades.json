@@ -1,0 +1,362 @@
+[
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Penguin",
+    "id": "charades-001"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Kangaroo",
+    "id": "charades-002"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Frog",
+    "id": "charades-003"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Rabbit",
+    "id": "charades-004"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Easy",
+    "text": "Dinosaur",
+    "id": "charades-005"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Flamingo",
+    "id": "charades-006"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Woodpecker",
+    "id": "charades-007"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Sloth",
+    "id": "charades-008"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Octopus",
+    "id": "charades-009"
+  },
+  {
+    "category": "Animals",
+    "difficulty": "Medium",
+    "text": "Meerkat",
+    "id": "charades-010"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Brushing your teeth",
+    "id": "charades-011"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Clapping",
+    "id": "charades-012"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Dancing",
+    "id": "charades-013"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Sleeping",
+    "id": "charades-014"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Easy",
+    "text": "Swimming",
+    "id": "charades-015"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Blowing up a balloon",
+    "id": "charades-016"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Losing your balance",
+    "id": "charades-017"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Hailing a taxi",
+    "id": "charades-018"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Lifting weights",
+    "id": "charades-019"
+  },
+  {
+    "category": "Actions",
+    "difficulty": "Medium",
+    "text": "Making a paper airplane",
+    "id": "charades-020"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Easy",
+    "text": "Pizza",
+    "id": "charades-021"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Easy",
+    "text": "Popcorn",
+    "id": "charades-022"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Easy",
+    "text": "Ice cream",
+    "id": "charades-023"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Easy",
+    "text": "A cup of tea",
+    "id": "charades-024"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Easy",
+    "text": "French fries",
+    "id": "charades-025"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Medium",
+    "text": "Rolling sushi",
+    "id": "charades-026"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Medium",
+    "text": "Flipping a pancake",
+    "id": "charades-027"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Medium",
+    "text": "Toasting a marshmallow",
+    "id": "charades-028"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Medium",
+    "text": "Squeezing a lemon",
+    "id": "charades-029"
+  },
+  {
+    "category": "Food & Drink",
+    "difficulty": "Medium",
+    "text": "Cracking an egg",
+    "id": "charades-030"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Easy",
+    "text": "Basketball",
+    "id": "charades-031"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Easy",
+    "text": "Tennis",
+    "id": "charades-032"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Easy",
+    "text": "Soccer",
+    "id": "charades-033"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Easy",
+    "text": "Baseball",
+    "id": "charades-034"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Easy",
+    "text": "Bowling",
+    "id": "charades-035"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Medium",
+    "text": "Rock climbing",
+    "id": "charades-036"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Medium",
+    "text": "Fencing",
+    "id": "charades-037"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Medium",
+    "text": "Table tennis",
+    "id": "charades-038"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Medium",
+    "text": "Hurdles",
+    "id": "charades-039"
+  },
+  {
+    "category": "Sports",
+    "difficulty": "Medium",
+    "text": "Curling",
+    "id": "charades-040"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Easy",
+    "text": "Chef",
+    "id": "charades-041"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Easy",
+    "text": "Firefighter",
+    "id": "charades-042"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Easy",
+    "text": "Teacher",
+    "id": "charades-043"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Easy",
+    "text": "Doctor",
+    "id": "charades-044"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Easy",
+    "text": "Pilot",
+    "id": "charades-045"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Medium",
+    "text": "Magician",
+    "id": "charades-046"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Medium",
+    "text": "Electrician",
+    "id": "charades-047"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Medium",
+    "text": "Mail carrier",
+    "id": "charades-048"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Medium",
+    "text": "Astronaut",
+    "id": "charades-049"
+  },
+  {
+    "category": "Jobs",
+    "difficulty": "Medium",
+    "text": "Zookeeper",
+    "id": "charades-050"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Umbrella",
+    "id": "charades-051"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Phone",
+    "id": "charades-052"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Toothbrush",
+    "id": "charades-053"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Guitar",
+    "id": "charades-054"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Easy",
+    "text": "Scissors",
+    "id": "charades-055"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "Binoculars",
+    "id": "charades-056"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "Vacuum cleaner",
+    "id": "charades-057"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "Stapler",
+    "id": "charades-058"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "A yo-yo",
+    "id": "charades-059"
+  },
+  {
+    "category": "Objects",
+    "difficulty": "Medium",
+    "text": "Lawn mower",
+    "id": "charades-060"
+  }
+]

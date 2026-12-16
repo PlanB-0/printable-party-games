@@ -1,0 +1,60 @@
+drawing-001 | Animals | Fish
+drawing-002 | Animals | Duck
+drawing-003 | Animals | Snail
+drawing-004 | Animals | Butterfly
+drawing-005 | Animals | Turtle
+drawing-006 | Animals | Giraffe
+drawing-007 | Animals | Jellyfish
+drawing-008 | Animals | Sea turtle
+drawing-009 | Animals | Ladybug
+drawing-010 | Animals | Peacock
+drawing-011 | Animals | Scorpion
+drawing-012 | Animals | Red panda
+drawing-013 | Food | Carrot
+drawing-014 | Food | Hamburger
+drawing-015 | Food | Egg
+drawing-016 | Food | Bunch of grapes
+drawing-017 | Food | Watermelon slice
+drawing-018 | Food | Bread loaf
+drawing-019 | Food | Waffle with syrup
+drawing-020 | Food | Taco with extra cheese
+drawing-021 | Food | Bowl of ramen
+drawing-022 | Food | Avocado toast
+drawing-023 | Food | Strawberry milkshake
+drawing-024 | Food | A stack of pancakes
+drawing-025 | Objects | Key
+drawing-026 | Objects | Pencil
+drawing-027 | Objects | Candle
+drawing-028 | Objects | Sunglasses
+drawing-029 | Objects | Kite
+drawing-030 | Objects | Bell
+drawing-031 | Objects | Wheelbarrow
+drawing-032 | Objects | Gardening gloves
+drawing-033 | Objects | Snow globe
+drawing-034 | Objects | Alarm clock with bells
+drawing-035 | Objects | A stapler
+drawing-036 | Objects | A pair of roller skates
+drawing-037 | Places | Beach
+drawing-038 | Places | Farm
+drawing-039 | Places | Zoo
+drawing-040 | Places | Forest
+drawing-041 | Places | Park
+drawing-042 | Places | School
+drawing-043 | Places | Tree house
+drawing-044 | Places | Aquarium tunnel
+drawing-045 | Places | Airport arrivals hall
+drawing-046 | Places | Bicycle shop
+drawing-047 | Places | Amusement park
+drawing-048 | Places | Farmers' market
+drawing-049 | Actions | Jump rope
+drawing-050 | Actions | Ride a bike
+drawing-051 | Actions | Water a plant
+drawing-052 | Actions | Walk a dog
+drawing-053 | Actions | Clap your hands
+drawing-054 | Actions | Fly a kite
+drawing-055 | Actions | Tie a shoelace
+drawing-056 | Actions | Skate on one foot
+drawing-057 | Actions | Hang a picture
+drawing-058 | Actions | Wash the dishes
+drawing-059 | Actions | Paint a fence
+drawing-060 | Actions | Flip a tortilla
